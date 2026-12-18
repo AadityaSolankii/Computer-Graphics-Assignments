@@ -7,7 +7,7 @@ int gm,gd = DETECT;
 float x1,x2,y1,y2,dx,dy,steps,x,y,xinc,yinc;
 int i ;
 initgraph(&gd,&gm,"C:\\TURBOC3\\BGI");
-printf("Enter the !st Coordinate of line(X1,Y1)");
+printf("Enter the 1st Coordinate of line(X1,Y1)");
 scanf("%f%f",&x1,&y1);
 printf("Enter the 2nd Coordinate of line(X2,Y2)");
 scanf("%f%f",&x2,&y2);
